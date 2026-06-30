@@ -1,0 +1,1233 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    overflow:hidden;
+
+    background:#ffd7ea;
+
+    color:white;
+
+}
+
+/* ===========================
+   LOADING
+=========================== */
+
+#loading{
+
+    position:fixed;
+
+    inset:0;
+
+    background:linear-gradient(135deg,#ffb6d9,#ff8fc4,#ffc4df);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    z-index:9999;
+
+}
+
+.loader{
+
+    width:80px;
+
+    height:80px;
+
+    border-radius:50%;
+
+    border:8px solid rgba(255,255,255,.4);
+
+    border-top:8px solid white;
+
+    animation:spin 1s linear infinite;
+
+}
+
+#loading h2{
+
+    margin-top:30px;
+
+    font-weight:500;
+
+    letter-spacing:2px;
+
+}
+
+@keyframes spin{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* ===========================
+   BACKGROUND
+=========================== */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    background:linear-gradient(
+        135deg,
+        #ffd6eb,
+        #ffb3d9,
+        #ff8fc7
+    );
+
+    background-size:300% 300%;
+
+    animation:bg 15s ease infinite;
+
+    z-index:-5;
+
+}
+
+@keyframes bg{
+
+    0%{
+
+        background-position:left;
+
+    }
+
+    50%{
+
+        background-position:right;
+
+    }
+
+    100%{
+
+        background-position:left;
+
+    }
+
+}
+
+/* ===========================
+   HEARTS
+=========================== */
+
+#hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+#hearts::before{
+
+    /* content:"💖 💕 ❤️ 💗 🌸 💖 ❤️ 💕"; */
+
+    white-space:pre;
+
+    position:absolute;
+
+    width:100%;
+
+    font-size:28px;
+
+    animation:heartFall 12s linear infinite;
+
+}
+
+@keyframes heartFall{
+
+    from{
+
+        transform:translateY(-120%);
+
+    }
+
+    to{
+
+        transform:translateY(120vh);
+
+    }
+
+}
+
+/* ===========================
+   BALLOONS
+=========================== */
+
+#balloons{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+}
+
+#balloons::before{
+
+    content:"🎈 🎈 🎈 🎈 🎈 🎈";
+
+    font-size:70px;
+
+    position:absolute;
+
+    width:100%;
+
+    bottom:-150px;
+
+    animation:balloonUp 20s linear infinite;
+
+}
+
+@keyframes balloonUp{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-140vh);
+
+    }
+
+}
+
+/* ===========================
+   SPARKLES
+=========================== */
+
+#sparkles{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+}
+
+#sparkles::before{
+
+    content:"✨ ⭐ ✨ ⭐ ✨ ⭐";
+
+    white-space:pre;
+
+    position:absolute;
+
+    width:100%;
+
+    font-size:24px;
+
+    animation:sparkMove 8s linear infinite;
+
+}
+
+@keyframes sparkMove{
+
+    from{
+
+        transform:translateY(-50px);
+
+    }
+
+    to{
+
+        transform:translateY(120vh);
+
+    }
+
+}
+
+/* ===========================
+   SECTION
+=========================== */
+
+section{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+/* ===========================
+   OPENING
+=========================== */
+
+.smallTitle{
+
+    letter-spacing:5px;
+
+    font-size:18px;
+
+    margin-bottom:20px;
+
+}
+
+.mainTitle{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:90px;
+
+    text-shadow:0 0 25px hotpink;
+
+}
+
+.name{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:75px;
+
+    margin-top:-10px;
+
+    text-shadow:0 0 25px deeppink;
+
+}
+
+.subtitle{
+
+    margin-top:20px;
+
+    font-size:22px;
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+
+    margin-top:40px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(90deg,#ff5da8,#ff2d8d);
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    box-shadow:0 0 25px rgba(255,20,147,.5);
+
+}
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    box-shadow:0 0 35px hotpink;
+
+}
+
+/* ===========================
+   HIDE
+=========================== */
+
+.hide{
+
+    display:none;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.mainTitle{
+
+font-size:65px;
+
+}
+
+.name{
+
+font-size:52px;
+
+}
+
+.subtitle{
+
+font-size:18px;
+
+}
+
+button{
+
+width:90%;
+
+}
+
+}
+
+/* ===========================
+   TYPING CARD
+=========================== */
+
+.typingCard{
+
+    width:750px;
+    max-width:95%;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    box-shadow:0 20px 60px rgba(255,105,180,.25);
+
+}
+
+#typingText{
+
+    text-align:left;
+
+    color:white;
+
+    font-size:22px;
+
+    line-height:42px;
+
+    min-height:280px;
+
+}
+
+.progress{
+
+    width:100%;
+
+    height:12px;
+
+    background:rgba(255,255,255,.35);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-top:35px;
+
+}
+
+#progressBar{
+
+    width:0;
+
+    height:100%;
+
+    background:linear-gradient(90deg,#ff2d8d,#ff7dbf);
+
+    border-radius:20px;
+
+}
+
+/* ===========================
+   CAKE
+=========================== */
+
+.cake{
+
+    position:relative;
+
+    margin:50px auto;
+
+    width:240px;
+
+    height:170px;
+
+}
+
+/* bawah */
+
+.cake::before{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:0;
+
+    left:0;
+
+    width:240px;
+
+    height:90px;
+
+    background:linear-gradient(#ff78b7,#ff4da6);
+
+    border-radius:0 0 20px 20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+/* atas */
+
+.top{
+
+    position:absolute;
+
+    top:45px;
+
+    width:240px;
+
+    height:40px;
+
+    background:#ff9fd0;
+
+    border-radius:20px;
+
+}
+
+/* cream */
+
+.cream{
+
+    position:absolute;
+
+    top:70px;
+
+    width:240px;
+
+    height:35px;
+
+    background:white;
+
+    border-radius:0 0 18px 18px;
+
+}
+
+.cream::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:15px;
+
+    top:18px;
+
+    width:18px;
+
+    height:18px;
+
+    background:white;
+
+    border-radius:50%;
+
+    box-shadow:
+    35px 0 white,
+    70px 0 white,
+    105px 0 white,
+    140px 0 white,
+    175px 0 white;
+
+}
+
+/* ===========================
+   CANDLE
+=========================== */
+
+.candle{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    top:-10px;
+
+    width:16px;
+
+    height:65px;
+
+    background:white;
+
+    border-radius:10px;
+
+}
+
+.candle::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:repeating-linear-gradient(
+        45deg,
+        hotpink 0,
+        hotpink 6px,
+        white 6px,
+        white 12px
+    );
+
+    border-radius:10px;
+
+}
+
+/* api */
+
+.flame{
+
+    position:absolute;
+
+    top:-22px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:18px;
+
+    height:26px;
+
+    background:gold;
+
+    border-radius:50% 50% 50% 50%;
+
+    animation:flicker .3s infinite alternate;
+
+    box-shadow:0 0 18px orange;
+
+}
+
+@keyframes flicker{
+
+    from{
+
+        transform:translateX(-50%) scale(1);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateX(-50%) scale(.82);
+
+        opacity:.8;
+
+    }
+
+}
+
+/* ===========================
+   CAKE TITLE
+=========================== */
+
+#cakePage h1{
+
+    font-size:55px;
+
+    font-family:'Great Vibes',cursive;
+
+    margin-bottom:15px;
+
+}
+
+#cakePage p{
+
+    font-size:22px;
+
+    margin-top:20px;
+
+}
+
+/* ===========================
+   FLOAT CAKE
+=========================== */
+
+.cake{
+
+    animation:floatCake 3s ease-in-out infinite;
+
+}
+
+@keyframes floatCake{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   GLOW
+=========================== */
+
+.cake::before{
+
+    box-shadow:
+    0 0 35px rgba(255,105,180,.35),
+    0 18px 35px rgba(0,0,0,.18);
+
+}
+
+.flame{
+
+    filter:drop-shadow(0 0 12px gold);
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.typingCard{
+
+padding:25px;
+
+}
+
+#typingText{
+
+font-size:18px;
+
+line-height:34px;
+
+}
+
+.cake{
+
+transform:scale(.8);
+
+}
+
+#cakePage h1{
+
+font-size:42px;
+
+}
+
+}
+
+/* =====================================
+   GIFT PAGE
+===================================== */
+
+#giftPage{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+}
+
+.giftBox{
+
+    font-size:130px;
+
+    animation:shakeGift 1s infinite;
+
+    cursor:pointer;
+
+    transition:.5s;
+
+    filter:drop-shadow(0 0 25px rgba(255,255,255,.7));
+
+}
+
+@keyframes shakeGift{
+
+    0%{transform:rotate(0deg);}
+    20%{transform:rotate(-8deg);}
+    40%{transform:rotate(8deg);}
+    60%{transform:rotate(-5deg);}
+    80%{transform:rotate(5deg);}
+    100%{transform:rotate(0deg);}
+
+}
+
+#openGift{
+
+    margin-top:30px;
+
+}
+
+/* =====================================
+   PHOTO PAGE
+===================================== */
+
+#photoPage{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+}
+
+.photoFrame{
+
+    width:340px;
+
+    background:white;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.35);
+
+    transform:rotate(-3deg);
+
+    transition:1s;
+
+}
+
+.photoFrame:hover{
+
+    transform:scale(1.05) rotate(0deg);
+
+}
+
+.photoFrame img{
+
+    width:100%;
+
+    border-radius:8px;
+
+}
+
+.photoFrame::after{
+
+    content:"For Zahra ";
+
+    display:block;
+
+    text-align:center;
+
+    color:#444;
+
+    margin-top:12px;
+
+    font-weight:600;
+
+}
+
+#photoPage h2{
+
+    margin-top:30px;
+
+    font-size:45px;
+
+    font-family:'Great Vibes',cursive;
+
+}
+
+#photoPage p{
+
+    margin-top:15px;
+
+    font-size:22px;
+
+}
+
+/* =====================================
+   ENDING
+===================================== */
+
+#endingPage{
+
+    background:linear-gradient(
+    to top,
+    #12001e,
+    #30104a,
+    #ff7fbf);
+
+}
+
+#endingPage h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:65px;
+
+    margin-bottom:20px;
+
+}
+
+#endingPage h2{
+
+    margin-top:30px;
+
+}
+
+#endingPage p{
+
+    margin:8px 0;
+
+    font-size:22px;
+
+}
+
+/* =====================================
+   ANIMATION
+===================================== */
+
+.fadeIn{
+
+    animation:fadeIn .8s forwards;
+
+}
+
+.fadeOut{
+
+    animation:fadeOut .8s forwards;
+
+}
+
+.zoom{
+
+    animation:zoom .8s;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes fadeOut{
+
+    from{
+
+        opacity:1;
+
+    }
+
+    to{
+
+        opacity:0;
+
+    }
+
+}
+
+@keyframes zoom{
+
+    from{
+
+        transform:scale(.7);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+/* =====================================
+   FLOATING STARS
+===================================== */
+
+.star{
+
+    position:fixed;
+
+    color:white;
+
+    animation:starMove 8s linear forwards;
+
+    pointer-events:none;
+
+}
+
+@keyframes starMove{
+
+    from{
+
+        transform:translateY(100vh);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(-120vh);
+
+        opacity:0;
+
+    }
+
+}
+
+/* =====================================
+   MADE WITH LOVE
+===================================== */
+
+.made{
+
+    position:fixed;
+
+    bottom:15px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    color:white;
+
+    font-size:14px;
+
+    opacity:.8;
+
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media(max-width:768px){
+
+.photoFrame{
+
+width:250px;
+
+}
+
+#photoPage h2{
+
+font-size:34px;
+
+}
+
+#photoPage p{
+
+font-size:18px;
+
+padding:0 20px;
+
+}
+
+#endingPage h1{
+
+font-size:42px;
+
+}
+
+#endingPage p{
+
+font-size:18px;
+
+}
+
+.giftBox{
+
+font-size:90px;
+
+}
+
+}
+
+.ending-card{
+
+    max-width:700px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(18px);
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:0 0 35px rgba(255,255,255,.2);
+
+}
+
+.ending-card h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:60px;
+
+    margin-bottom:15px;
+
+}
+
+.ending-card h2{
+
+    margin:20px 0;
+
+}
+
+.ending-card p{
+
+    line-height:34px;
+
+    font-size:20px;
+
+    margin-top:15px;
+
+}
+
+/* ===========================
+   ENDING CARD
+=========================== */
+
+.ending-card{
+
+    width:80%;
+    max-width:750px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    box-shadow:0 0 40px rgba(255,255,255,.3);
+
+    animation:zoom .8s;
+
+}
+
+.ending-card h1{
+
+    font-family:'Great Vibes',cursive;
+    font-size:58px;
+
+    margin-bottom:10px;
+
+}
+
+.ending-card h2{
+
+    margin-bottom:30px;
+
+}
+
+#endingMessage{
+
+    font-size:22px;
+
+    line-height:38px;
+
+    white-space:pre-line;
+
+    min-height:280px;
+
+}
+
+#restartBtn{
+
+    margin-top:35px;
+
+}
